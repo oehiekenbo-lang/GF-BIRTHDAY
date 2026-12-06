@@ -1,0 +1,41 @@
+CERITA BUAT KAMU — rangkaian 3 bagian
+=====================================
+
+Buka index.html — dobel-klik juga jalan, atau http://127.0.0.1:8700/
+
+QR
+  qr_hp.png  -> http://192.168.18.250:8700/   (scan pakai HP, harus satu wifi)
+  qr_pc.png  -> file:///C:/RANGKAIAN/index.html (buka di PC ini)
+  server harus nyala dulu: cd C:/RANGKAIAN && python -m http.server 8700 --bind 0.0.0.0
+  port 8700 udah dibukain di Windows Firewall
+
+URUTAN
+  1. PLEASE (envelope -> kartu -> busur panah -> surat -> planner -> tiket)
+     tombol terakhir "Balik ke surat"  ->  jadi "lanjut"
+  2. kue ulang tahun (jatuh bertahap, lilin nyala, teks ngetik)
+     tombol "Putar lagi"               ->  jadi "ayooo!!"
+  3. Kamu & Aku (bintang, nama otomatis PIYO & CIPAA,
+     teks akhir: DITUNGGU YA KABAR SELANJUTNYA DI RIAU!)
+
+LAGU
+  - lagu diputar dari index.html (audio induk), bukan dari dalam bagian 1
+  - tombol "Play Musik" di bagian 1: suara asli di dalam dibisukan, yang bunyi
+    audio induk -> jadi lagu terus jalan walau pindah ke kue dan ke Kamu & Aku
+  - tanpa loop: jalan terus sampai file mp3-nya habis (181 detik)
+
+CATATAN TEKNIS
+  - 3 halaman disimpan sebagai teks di index.html lalu dimuat ke iframe srcdoc
+  - tiap 250ms dicek: kalau tombol target muncul, teksnya diganti + dikasih
+    listener yang langsung muat bagian berikutnya (fade 0.4s)
+  - aset bagian 1 (foto/, lagu.mp3) ada di folder ini
+  - ketiga bagian tetap utuh sendiri-sendiri di folder aslinya
+
+YANG BISA DIUBAH
+  - nama/kata di tiap bagian: edit blok "EDIT DI SINI" di file aslinya
+    (C:/BITHDAY GF, C:/KUE ULANG TAHUN, C:/TU Y YO), lalu jalankan ulang
+    pembuatnya. Atau edit langsung: ganti teks "Balik ke surat" / "Putar lagi"
+    di bagian GANTI pada index.html
+  - urutan: ubah array BAGIAN + GANTI di index.html
+
+BELUM MASUK
+  - C:/LOVELY ALBUM (notif -> kado -> album 6 kotak -> surat)
